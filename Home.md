@@ -13,7 +13,7 @@ O projeto envolve:
 Utiliza as novas APIs abertas do ComprasGov para acessar dados de compras públicas, facilitando o desenvolvimento e integração de modelos de IA.
 
 ## Sobre Contratações Públicas
-Para uma compreensão aprofundada dos processos de licitações públicas e gestão contratual, acesse nossa página [Sobre Contratações Públicas](https://github.com/gestaogovbr/comprasgov-insights/wiki/sobre_contratacoes_publicas).
+Para uma compreensão aprofundada dos processos de licitações públicas e gestão contratual, acesse nossa página [Sobre Contratações Públicas](https://github.com/gestaogovbr/comprasgov-insights/wiki/Sobre-Contrata%C3%A7%C3%B5es-P%C3%BAblicas).
 
 Essa seção fornece uma visão abrangente das leis, regulamentos e práticas envolvidas nas aquisições governamentais no Brasil, abordando temas como:
 * Tipos de Licitações: Explicação detalhada dos diferentes tipos de licitações públicas.
@@ -26,10 +26,10 @@ Essa seção fornece uma visão abrangente das leis, regulamentos e práticas en
 Para instalar e configurar o ComprasGov Insights, siga o [Guia de Instalação](https://github.com/gestaogovbr/comprasgov-insights/wiki/guia_de_instalacao).
 
 ## Guia de Uso
-Para aprender a utilizar o sistema e suas funcionalidades, acesse os [Guia de Uso](https://github.com/gestaogovbr/comprasgov-insights/wiki/guia_de_uso).
+Para aprender a utilizar o sistema e suas funcionalidades, acesse os [Guia de Uso](https://github.com/gestaogovbr/comprasgov-insights/wiki/Guias-de-Uso).
 
 ## Contribuindo para o Projeto
-Contribuições são bem-vindas! Veja o nosso [Guia de Contribuição](https://github.com/gestaogovbr/comprasgov-insights/wiki/guia_de_contribuição).
+Contribuições são bem-vindas! Veja o nosso [Guia de Contribuição](https://github.com/gestaogovbr/comprasgov-insights/wiki/Guias-de-Instala%C3%A7%C3%A3o).
 
 ## Licença
 Este projeto é licenciado sob os termos da [Licença MIT](https://github.com/gestaogovbr/comprasgov-insights/LICENSE).
