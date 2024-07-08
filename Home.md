@@ -23,13 +23,13 @@ Essa seção fornece uma visão abrangente das leis, regulamentos e práticas en
 * Transparência e Compliance: Mecanismos para garantir a transparência e a conformidade nas aquisições.
 
 ## Guia de Instalação
-Para instalar e configurar o ComprasGov Insights, siga o [Guia de Instalação](https://github.com/gestaogovbr/comprasgov-insights/wiki/guia_de_instalacao).
+Para instalar e configurar o ComprasGov Insights, siga o [Guia de Instalação](https://github.com/gestaogovbr/comprasgov-insights/wiki/Guias-de-Instala%C3%A7%C3%A3o).
 
 ## Guia de Uso
 Para aprender a utilizar o sistema e suas funcionalidades, acesse os [Guia de Uso](https://github.com/gestaogovbr/comprasgov-insights/wiki/Guias-de-Uso).
 
 ## Contribuindo para o Projeto
-Contribuições são bem-vindas! Veja o nosso [Guia de Contribuição](https://github.com/gestaogovbr/comprasgov-insights/wiki/Guias-de-Instala%C3%A7%C3%A3o).
+Contribuições são bem-vindas! Veja o nosso [Guia de Contribuição](https://github.com/gestaogovbr/comprasgov-insights/wiki/Guia-de-Contribui%C3%A7%C3%A3o).
 
 ## Licença
 Este projeto é licenciado sob os termos da [Licença MIT](https://github.com/gestaogovbr/comprasgov-insights/LICENSE).
