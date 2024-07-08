@@ -25,7 +25,7 @@ Essa seção fornece uma visão abrangente das leis, regulamentos e práticas en
 ## Guia de Instalação
 Para instalar e configurar o ComprasGov Insights, siga o [Guia de Instalação](https://github.com/gestaogovbr/comprasgov-insights/wiki/Guias-de-Instala%C3%A7%C3%A3o).
 
-## Guia de Uso
+## Guias de Uso
 Para aprender a utilizar o sistema e suas funcionalidades, acesse os [Guia de Uso](https://github.com/gestaogovbr/comprasgov-insights/wiki/Guias-de-Uso).
 
 ## Contribuindo para o Projeto
