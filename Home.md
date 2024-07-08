@@ -12,12 +12,6 @@ O projeto envolve:
 ## APIs Abertas do ComprasGov
 Utiliza as novas APIs abertas do ComprasGov para acessar dados de compras públicas, facilitando o desenvolvimento e integração de modelos de IA.
 
-## Guia de Instalação
-Para instalar e configurar o ComprasGov Insights, siga o [Guia de Instalação](https://github.com/gestaogovbr/comprasgov-insights/wiki/guia_de_instalacao).
-
-## Guia de Uso
-Para aprender a utilizar o sistema e suas funcionalidades, acesse os [Guia de Uso](https://github.com/gestaogovbr/comprasgov-insights/wiki/guia_de_uso).
-
 ## Sobre Contratações Públicas
 Para uma compreensão aprofundada dos processos de licitações públicas e gestão contratual, acesse nossa página [Sobre Contratações Públicas](https://github.com/gestaogovbr/comprasgov-insights/wiki/sobre_contratacoes_publicas).
 
@@ -27,6 +21,12 @@ Essa seção fornece uma visão abrangente das leis, regulamentos e práticas en
 * Processo de Licitação: Passo a passo do processo licitatório, desde a preparação até a adjudicação.
 * Gestão de Contratos: Melhores práticas para a gestão eficaz de contratos públicos.
 * Transparência e Compliance: Mecanismos para garantir a transparência e a conformidade nas aquisições.
+
+## Guia de Instalação
+Para instalar e configurar o ComprasGov Insights, siga o [Guia de Instalação](https://github.com/gestaogovbr/comprasgov-insights/wiki/guia_de_instalacao).
+
+## Guia de Uso
+Para aprender a utilizar o sistema e suas funcionalidades, acesse os [Guia de Uso](https://github.com/gestaogovbr/comprasgov-insights/wiki/guia_de_uso).
 
 ## Contribuindo para o Projeto
 Contribuições são bem-vindas! Veja o nosso [Guia de Contribuição](https://github.com/gestaogovbr/comprasgov-insights/wiki/guia_de_contribuição).
