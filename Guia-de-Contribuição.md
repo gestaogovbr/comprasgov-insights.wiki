@@ -31,8 +31,8 @@ No GitHub, navegue até o seu repositório forkado e crie um novo pull request p
 # Código de Conduta
 Pedimos que todos os contribuidores leiam e sigam nosso Código de Conduta para garantir um ambiente inclusivo e respeitoso.
 
-## Revisão de Pull Requests
+# Revisão de Pull Requests
 Os pull requests serão revisados pela equipe de desenvolvimento. Agradecemos sua paciência durante este processo.
 
-## Problemas e Sugestões
+# Problemas e Sugestões
 Para relatar problemas ou fazer sugestões, abra uma [issue](https://github.com/gestaogovbr/comprasgov-insights/issues).
