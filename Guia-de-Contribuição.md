@@ -1,9 +1,7 @@
-# Guia de Contribuição
-
-## Introdução
+# Introdução
 Estamos animados por você considerar contribuir com o ComprasGov Insights! Este guia ajudará você a começar a contribuir de forma eficaz.
 
-## Como Contribuir
+# Como Contribuir
 1. Fork o Repositório
 Crie um fork do repositório para sua conta GitHub.
 1. Clone o Repositório Forkado
@@ -30,7 +28,7 @@ git push origin minha-contribuicao
 
 No GitHub, navegue até o seu repositório forkado e crie um novo pull request para o repositório original.
 
-## Código de Conduta
+# Código de Conduta
 Pedimos que todos os contribuidores leiam e sigam nosso Código de Conduta para garantir um ambiente inclusivo e respeitoso.
 
 ## Revisão de Pull Requests
